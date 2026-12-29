@@ -2,7 +2,7 @@
 
 一个「够用的 WordPress 最小闭环」：**管理端用 Soybean Admin（Vue3）写文章、审评论、管媒体；后端用 Java 8 + Spring Boot 2.7 + MyBatis-Plus + MySQL 提供接口；前台是纯静态 HTML5 页面，直接 fetch 接口渲染**。
 
-![前台首页](docs/screenshots/web-home.png)
+![内容管理](docs/screenshots/admin-posts.png)
 
 | 部分 | 技术栈 | 目录 |
 | --- | --- | --- |
